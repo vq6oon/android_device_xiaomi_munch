@@ -84,7 +84,7 @@ BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 BOARD_KERNEL_SEPARATED_DTBO := true
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 TARGET_KERNEL_SOURCE := kernel/xiaomi/munch
-TARGET_KERNEL_CONFIG := munch_defconfig
+TARGET_KERNEL_CONFIG := vendor/munch_defconfig
 TARGET_KERNEL_CLANG_VERSION := r563880c
 
 # Miui Camera
@@ -148,6 +148,7 @@ VENDOR_SECURITY_PATCH := 2025-04-01
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 include device/lineage/sepolicy/libion/sepolicy.mk
 include device/lineage/sepolicy/libperfmgr/sepolicy.mk
+include vendor/lunaris/dolby/BoardConfigDolby.mk
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
 SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/public
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor

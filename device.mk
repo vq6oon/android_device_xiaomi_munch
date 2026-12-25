@@ -14,7 +14,7 @@ $(call inherit-product, hardware/qcom-caf/common/common.mk)
 $(call inherit-product-if-exists, vendor/xiaomi/miuicamera/miuicamera.mk)
 
 # Call the Dolby setup
-$(call inherit-product, vendor/dolby/dolby.mk)
+$(call inherit-product, vendor/lunaris/dolby/dolby.mk)
 
 # Private key for signed build
 -include vendor/private-keys/keys/keys.mk
